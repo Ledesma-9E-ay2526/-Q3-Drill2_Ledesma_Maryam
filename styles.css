@@ -1,0 +1,12 @@
+.container {
+     background-color: rgb(255, 255, 255);
+    border: 1px solid gray;
+    width: 70%;
+    margin: 0px auto;
+    text-align: center;
+    padding: 10px;
+}
+
+body {
+    background-color: pink;
+}
